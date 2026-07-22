@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Writing"
+  short_description: "按个人文风完成中文学生文章的生成、改写与自然化润色"
+  default_prompt: "使用 $personal-writing 按我的个人文风撰写或修改一篇中文学生文章。"
